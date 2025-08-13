@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500&display=swap" rel="stylesheet">
+    <title>Lojinha das Graças</title>
+</head>
+
+<body>
+
+    <header class="header-outer">
+	<div class="header-inner responsive-wrapper">
+		<div class="header-logo">
+			<img src="./img/ns.png" />
+		</div>
+		<nav class="header-navigation">
+			<a href="#">Início</a>
+			<a href="#">Quem Somos</a>
+			<a href="#">Como Comprar</a>
+			<a href="#">Fale Conosco</a>
+			<button>Menu</button>
+		</nav>
+	</div>
+</header>
+
+    <main>
+        <div class="content">
+            <div class="slides">
+                <input type="radio" name="radio" id="slide1" checked>
+                <input type="radio" name="radio" id="slide2">
+                <input type="radio" name="radio" id="slide3">
+                <input type="radio" name="radio" id="slide4">
+                <input type="radio" name="radio" id="slide5">
+
+                <div class="slide s1">
+                    <img src="./img/1.jpg" alt="medieval">
+                </div>
+
+                <div class="slide">
+                    <img src="./img/2.jpg" alt="arvores roxas">
+                </div>
+
+                <div class="slide">
+                    <img src="./img/3.jpg" alt="Prédios">
+                </div>
+
+                <div class="slide">
+                    <img src="./img/4.jpg" alt="cristais">
+                </div>
+
+                <div class="slide">
+                    <img src="./img/5.jpg" alt="the first tree">
+                </div>
+            </div>
+
+            <div class="navegation">
+                <label class="bar" for="slide1"></label>
+                <label class="bar" for="slide2"></label>
+                <label class="bar" for="slide3"></label>
+                <label class="bar" for="slide4"></label>
+                <label class="bar" for="slide5"></label>
+            </div>
+        </div>
+
+        <section>
+            <div class="product">
+                <img src="./img/ns.png" alt="Produto 1">
+                <div class="product-info">
+                    <h2>Produto 1</h2>
+                    <p>Descrição do Produto 1.</p>
+                    <p>Preço: R$ 19,99</p>
+                    <button onclick="addToCart('Produto 1', 19.99)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="./img/Suporte.png" alt="Produto 2">
+                <div class="product-info">
+                    <h2>Porta Celular São Celular</h2>
+                    <p>MDF Tam: 15,5cm x 9,8cm x 10,7cm.</p>
+                    <p>Preço: R$ 29,99</p>
+                    <button onclick="addToCart('Porta Celular São Celular', 29.99)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="./img/ns.png" alt="Produto 3">
+                <div class="product-info">
+                    <h2>Produto 3</h2>
+                    <p>Descrição do Produto 3.</p>
+                    <p>Preço: R$ 29,99</p>
+                    <button onclick="addToCart('Produto 3', 29.99)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="./img/ns.png" alt="Produto 4">
+                <div class="product-info">
+                    <h2>Produto 4</h2>
+                    <p>Descrição do Produto 4.</p>
+                    <p>Preço: R$ 29,99</p>
+                    <button onclick="addToCart('Produto 4', 29.99)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="./img/ns.png" alt="Produto 5">
+                <div class="product-info">
+                    <h2>Produto 5</h2>
+                    <p>Descrição do Produto 5.</p>
+                    <p>Preço: R$ 29,99</p>
+                    <button onclick="addToCart('Produto 5', 29.99)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="./img/ns.png" alt="Produto 6">
+                <div class="product-info">
+                    <h2>Produto 6</h2>
+                    <p>Descrição do Produto 6.</p>
+                    <p>Preço: R$ 29,99</p>
+                    <button onclick="addToCart('Produto 6', 29.99)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="./img/ns.png" alt="Produto 7">
+                <div class="product-info">
+                    <h2>Produto 7</h2>
+                    <p>Descrição do Produto 7.</p>
+                    <p>Preço: R$ 29,99</p>
+                    <button onclick="addToCart('Produto 7', 29.99)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="./img/ns.png" alt="Produto 8">
+                <div class="product-info">
+                    <h2>Produto 8</h2>
+                    <p>Descrição do Produto 8.</p>
+                    <p>Preço: R$ 29,99</p>
+                    <button onclick="addToCart('Produto 8', 29.99)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="add-to-cart-modal" class="modal-add-to-cart">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeAddToCartModal()">&times;</span>
+            <h3 id="modal-title">Item Adicionado!</h3>
+            <p>O item <strong id="modal-item-name">Nome do Produto</strong> foi adicionado ao seu carrinho.</p>
+            <div class="modal-item-details">
+                <p>Quantidade: <span id="modal-item-quantity">1</span></p>
+                <p>Preço: <span id="modal-item-price">R$ 0,00</span></p>
+            </div>
+            <div class="modal-actions">
+                <button onclick="continueShopping()">Continuar Comprando</button>
+                <button onclick="goToCart()">Ver Carrinho</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="cart-popup" class="cart-popup">
+        <div id="cart-content" class="cart-content">
+            <h2>Carrinho de Compras</h2>
+            <ul id="cart-list"></ul>
+            <button id="send-button" onclick="sendWhatsApp()">Enviar no WhatsApp</button>
+            <button id="close-button" onclick="closeCart()">Fechar</button>
+        </div>
+    </div>
+
+    <footer>
+        <h2 class="name-footer">Lojinha das Graças</h2>
+        <ul class="link-footer">
+            <li><a href="#"><img class="instagram" src="./img/insta.png" alt="Instagram"></a></li>
+            <li><a href="#"><img class="whatsapp" src="./img/whats.png" alt="WhatsApp"></a></li>
+            <li><a href="#"><img class="tiktok" src="./img/tiktok.png" alt="Tiktok"></a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
